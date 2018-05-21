@@ -11,13 +11,13 @@ The built in node user interface is defined in the [node.script](https://github.
 It can be opened with this address http://127.0.0.1:16820/nodix.site/ .
 
 
-## Block explorer
+## Block explorer module
 
-Expose the API to browse the local blockchain using the browser webapp.
+Expose the HTTP API to get information about the local blockchain state using the browser webapp.
 
 https://github.com/NodixBlockchain/nodix/tree/master/block_explorer
 
-## Wallet
+## RPC Wallet module
 
 Expose the RPC API to manage decryption of private addresses, accounts, 
 transaction signature and staking in the browser webapp.
