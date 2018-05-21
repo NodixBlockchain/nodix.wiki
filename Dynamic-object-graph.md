@@ -16,7 +16,7 @@ https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/strbuffer.h
 
 https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/http.h
 
-## crypto graphic hash
+## Cryptographic hash
 
 https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/sha256.h
 https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/md5.h
