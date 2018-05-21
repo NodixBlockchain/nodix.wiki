@@ -1,4 +1,4 @@
-# Implementation of the core node feature, network service, message processing and handling
+# Implementation of the core node feature, network service and message processing.
 
 https://github.com/NodixBlockchain/nodix/tree/master/node_adx
 
