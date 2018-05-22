@@ -11,7 +11,7 @@ Get serialized size of the object graph.
 * [write_node(mem_zone_ref_const_ptr key, unsigned char *payload)](https://github.com/NodixBlockchain/nodix/blob/master/protocol_adx/protocol.c#L478) 
 Serialize the node to binary form. payload must be allocated to the size returned by get_node_size first.
 
-* [read_node(mem_zone_ref_ptr key, const unsigned char *payload,size_t len)](https://github.com/NodixBlockchain/nodix/blob/master/protocol_adx/protocol.c#L817)
+* [read_node(mem_zone_ref_ptr key, const unsigned char *payload,size_t len)](https://github.com/NodixBlockchain/nodix/blob/master/protocol_adx/protocol.c#L868)
 Deserialize the bound checked data based on object type information.
 
 
