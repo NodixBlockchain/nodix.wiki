@@ -5,7 +5,7 @@ https://github.com/NodixBlockchain/nodix/tree/master/protocol_adx
 * [ init_node(mem_zone_ref_ptr key)](https://github.com/NodixBlockchain/nodix/blob/master/protocol_adx/protocol.c#L102)
 Initialize all the fields in a dynamically typed object.
 
-* [get_node_size(mem_zone_ref_ptr key)](https://github.com/NodixBlockchain/nodix/blob/master/protocol_adx/protocol.c#L207)
+* [get_node_size(mem_zone_ref_ptr key)](https://github.com/NodixBlockchain/nodix/blob/master/protocol_adx/protocol.c#L213)
 Get serialized size of the object graph.
 
 * [write_node(mem_zone_ref_const_ptr key, unsigned char *payload)](https://github.com/NodixBlockchain/nodix/blob/master/protocol_adx/protocol.c#L454) 
