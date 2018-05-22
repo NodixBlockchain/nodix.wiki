@@ -43,7 +43,9 @@ https://github.com/NodixBlockchain/nodix/blob/master/libcon/base/std_str.h
 
 https://github.com/NodixBlockchain/nodix/blob/master/libcon/base/string.c
 
-### utf.c implement UTF8 character set handling.
+### utf.c implement UTF character encoding.
+
+https://github.com/NodixBlockchain/nodix/blob/master/libcon/base/utf.h
 
 https://github.com/NodixBlockchain/nodix/blob/master/libcon/base/utf.c
 
