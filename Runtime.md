@@ -39,6 +39,8 @@ Do nothing if using Mark&Sweep GC.
 
 ### string.c implement C strings manipulation
 
+https://github.com/NodixBlockchain/nodix/blob/master/libcon/base/std_str.h
+
 https://github.com/NodixBlockchain/nodix/blob/master/libcon/base/string.c
 
 ### utf.c implement UTF8 character set handling.
@@ -48,8 +50,22 @@ https://github.com/NodixBlockchain/nodix/blob/master/libcon/base/utf.c
 
 ## Loading of cross-OS dynamically linked position independant binary modules.
 
+https://github.com/NodixBlockchain/nodix/blob/master/libcon/include/tpo_mod.h
+
 https://github.com/NodixBlockchain/nodix/blob/master/libcon/tpo_mod.c
 
 ## Dynamic strings
 
+https://github.com/NodixBlockchain/nodix/blob/master/libcon/include/strs.h
+
 https://github.com/NodixBlockchain/nodix/blob/master/libcon/strs.c
+
+## OS specific code for I/O API (files and sockets)
+
+### win32 version
+
+https://github.com/NodixBlockchain/nodix/tree/master/libcon/win32
+
+### unix version
+
+https://github.com/NodixBlockchain/nodix/tree/master/libcon/unix
