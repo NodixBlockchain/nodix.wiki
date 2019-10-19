@@ -21,7 +21,7 @@ https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/md5.h
 
 https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/cypher.h
 
-## Simple script parser
+## Script parser
 
 https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/parser.h
 
