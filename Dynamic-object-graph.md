@@ -12,10 +12,6 @@ https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/tree.h
 
 https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/strbuffer.h
 
-## HTTP protocol implemention
-
-https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/http.h
-
 ## Cryptographic hash
 
 https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/sha256.h
@@ -29,8 +25,12 @@ https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/cypher.h
 
 https://github.com/NodixBlockchain/nodix/blob/master/libbase/include/parser.h
 
-Alongside with the blockchain structure allow to manipulate structured data stored on the blockchain 
-in the script language as a graph of garbage collected object.
+Manipulation of structured data stored on the blockchain in the script language as a graph of garbage collected object.
 
-Objects manipulated in the script can be easily converted to json embeded in generated webpage, or used to initialize global javascript variables, or sent as parameters of binary modules functions using the dynamic object interface.
+Objects manipulated in the script can be 
+
+1. Converted to json data in generated web pages.
+2. Used to initialize global javascript variables.
+3. Used as data for javascript event sources.
+4. sent as parameters of core modules API.
 
