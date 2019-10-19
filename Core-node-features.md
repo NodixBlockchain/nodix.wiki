@@ -2,5 +2,9 @@
 
 https://github.com/NodixBlockchain/nodix/tree/master/node_adx
 
-Base node object definition with P2P message handling and module import declaration from the [node definition script](https://github.com/NodixBlockchain/nodix/blob/master/export/nodix.node).
+Loading configuration from the node script file https://github.com/NodixBlockchain/nodix/blob/master/export/nodix.node.
+
+Handling P2P message (blocks,transactions,files) , blockchain state, and implementing the other services( HTTP, JSON/RPC, STRATUM ).
+
+
 
